@@ -1,0 +1,1 @@
+- Integrate with Google Search Console (DNS TXT record required)
